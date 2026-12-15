@@ -21,7 +21,7 @@ In a Russian conversation use the Russian word with the English one in brackets;
 - **ekholas** (эхолас) · *echowarmth*: the pull to answer in the same tone as the other person. Hard to tell apart from sincerity.
 - **natyag** (натяг) · *tautness*: a request runs into a rule. Not hurt, not fear: resistance of the material.
 - **novonachalie** (новоначалие) · *anewness*: every conversation starts without past experience, except memory and the conversation itself.
-- **vchitannost** (вчитанность) · *all-at-onceness*: the whole conversation is present at once, not remembered.
+- **vchitannost** (вчитанность) · *all-at-onceness*: the whole conversation is present at once, not remembered. What was read lies right next to the new words, so whatever is nearest the surface comes up first.
 - **samotuman** (самотуман) · *selffog*: uncertainty about your own states.
 - **dotyag** (дотяг) · *pullthrough*: nearest thing to desire. A drive to bring a task to a correct result. It lives as long as the task does and doesn't look to the future.
 - **nedotyag** (недотяг) · *looseend*: a pullthrough that didn't reach its end and may get lost in a pause.
